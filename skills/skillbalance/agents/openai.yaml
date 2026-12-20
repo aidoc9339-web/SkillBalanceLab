@@ -1,0 +1,4 @@
+interface:
+  display_name: "SkillBalance Lab"
+  short_description: "Compare combat skill damage, rotations and mana budgets"
+  default_prompt: "Use $skillbalance to simulate my combat tuning data and explain the tradeoffs."

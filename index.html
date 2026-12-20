@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SkillBalance Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <svg
+          width="34"
+          height="34"
+          viewBox="0 0 34 34"
+          fill="none"
+          stroke="#baf678"
+          stroke-width="5"
+        >
+          <path d="M4 26V16M13 26V5M22 26V11M31 26V2" /></svg
+        ><b>SkillBalance <em>Lab</em></b
+        ><button id="lang" class="right">EN</button><button id="reset"></button
+        ><input type="file" id="file" hidden accept=".json" /><button
+          id="open"
+        ></button
+        ><button id="save" class="green"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="line intro">
+        <h1 id="heading"></h1>
+        <div id="tabs" class="line"></div>
+        <button id="config" class="right"></button>
+      </div>
+      <div class="line sub" id="scene"></div>
+      <div id="message" role="alert"></div>
+      <div class="grid">
+        <div class="left">
+          <section id="summary"></section>
+          <article>
+            <div class="line toolbar">
+              <strong id="ranking"></strong
+              ><select id="metric" class="right"></select
+              ><button id="pin"></button>
+            </div>
+            <div id="rows"></div>
+            <div class="hint" id="legend"></div>
+          </article>
+          <article>
+            <div class="line">
+              <strong id="insight"></strong
+              ><button class="right" id="events"></button>
+            </div>
+            <div id="findings"></div>
+            <div id="log" hidden></div>
+          </article>
+          <div class="line foot">
+            <button id="csv">CSV ↓</button><button id="report"></button
+            ><button id="pair"></button><button id="raw"></button>
+          </div>
+        </div>
+        <article class="settings">
+          <div class="line">
+            <strong id="tune"></strong><button id="new" class="right"></button>
+          </div>
+          <select id="pick"></select>
+          <div id="fields"></div>
+          <div class="line">
+            <button id="undo"></button
+            ><button id="apply" class="green right"></button>
+          </div>
+          <p id="help" class="hint"></p>
+        </article>
+      </div>
+      <dialog id="dialog">
+        <form id="form">
+          <h2 id="dialogTitle"></h2>
+          <div id="modal"></div>
+          <p id="error"></p>
+          <div class="line">
+            <button type="button" id="cancel"></button
+            ><button class="right green" id="confirm"></button>
+          </div>
+        </form>
+      </dialog>
+    </main>
+    <script src="balance.js"></script>
+    <script src="demo.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>
